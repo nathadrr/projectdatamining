@@ -1,0 +1,96 @@
+ProductId,ProductName,Variant,Category,Price,Description,MenuType,Temperature,Beantype
+1,Add on Aren,12,0,0,"Tambahan sirup gula aren murni, memberikan rasa manis karamel alami khas Indonesia",0,0,0
+2,Add on Simple Syrup,12,0,0,Tambahan sirup gula sederhana (air dan gula) sebagai pemanis dasar untuk semua minuman,0,0,0
+3,Air Mineral,12,2,5000,Air minum murni dalam kemasan,0,1,0
+4,Americano,5,1,20000,"Minuman kopi hitam yang dibuat dengan menambahkan air panas ke shot espresso, menggunakan pilihan biji Houseblend (perpaduan robusta dan arabica)",0,2,2
+5,Americano,10,1,20000,"Minuman kopi hitam yang dibuat dengan menambahkan air dingin dan es batu ke shot espresso, menggunakan pilihan biji Houseblend (perpaduan robusta dan arabica)",0,3,2
+6,Americano,4,1,20000,"Minuman kopi hitam yang dibuat dengan menambahkan air panas ke shot espresso, menggunakan pilihan biji Arabica 100%",0,2,3
+7,Americano,9,1,20000,"Minuman kopi hitam yang dibuat dengan menambahkan air dingin dan es batu ke shot espresso, menggunakan pilihan biji Arabica 100%",0,3,3
+8,Apple Pie Latte,12,1,24000,"Minuman latte dengan perpaduan espresso, susu, dan sirup rasa apel pie yang manis, memberikan sensasi seperti memakan pie apel dalam bentuk minuman",0,1,1
+9,Apple Pie Latte,12,1,30000,"Minuman ukuran besar dari latte dengan perpaduan espresso, susu, dan sirup rasa apel pie yang manis, memberikan sensasi seperti memakan pie apel dalam bentuk minuman",1,1,1
+10,Black,12,1,20000,"Minuman kopi hitam murni dalam ukuran besar, diseduh dengan metode pour-over atau french press untuk mengekstrak rasa lengkap dari biji kopi blend yang seimbang",1,1,1
+11,Black,7,1,20000,"Minuman kopi hitam murni dalam ukuran besar, diseduh dengan metode pour-over atau french press untuk mengekstrak rasa lengkap dari karakteristik biji Houseblend yang balanced dan nutty",1,1,2
+12,Black,0,1,20000,"Minuman kopi hitam murni dalam ukuran besar, diseduh dengan metode pour-over atau french press untuk mengekstrak rasa lengkap dari karakteristik biji Arabica yang acidic, fruity, dan kompleks",1,1,3
+13,Banana Bread,2,3,12000,"Kue pisang lembut yang terbuat dari pisang asli, tepung, telur, dan mentega, dengan taburan cokelat chips",0,0,0
+14,Banana Bread,14,3,12000,"Kue pisang lembut yang terbuat dari pisang asli, tepung, telur, dan mentega, dengan rasa original",0,0,0
+15,Basic Latte,4,1,23000,"Minuman klasik dengan 1 shot espresso dari biji kopi Arabica, susu steamed, dan lapisan microfoam yang tipis",0,2,3
+16,Basic Latte,10,1,23000,"Minuman klasik dengan 1 shot espresso dari biji kopi Houseblend, susu dingin, dan es batu",0,3,2
+17,Basic Latte,5,1,23000,"Minuman klasik dengan 1 shot espresso dari biji kopi Houseblend, susu steamed, dan lapisan microfoam yang tipis",0,2,2
+18,Basic Latte,9,1,23000,"Minuman klasik dengan 1 shot espresso dari biji kopi Arabica, susu dingin, dan es batu",0,3,3
+19,Berry Cake,12,2,24000,Minuman manis asam segar terinspirasi dari kue lembut dengan lapisan krim dan campuran berry,0,1,0
+20,Biru,12,1,24000,"Minuman menyegarkan berwarna biru cerah dengan perpaduan lemon dan sedikit soda, memberikan sensasi segar seperti langit musim panas",0,1,1
+21,Biru,12,1,30000,"Minuman ukuran besar menyegarkan berwarna biru cerah dengan perpaduan lemon dan sedikit soda, memberikan sensasi segar seperti langit musim panas",1,1,1
+22,Black Rice,8,2,23000,"Minuman manis gurih terinspirasi dari ketan hitam tradisional, disajikan dengan es yang memiliki tekstur lembut dan sedikit creamy",0,3,0
+23,Black Rice,3,2,23000,"Minuman manis gurih terinspirasi dari ketan hitam tradisional, disajikan secara panas dengan tekstur lembut dan sedikit creamy",0,2,0
+24,Burnt Sugar,12,3,12000,"Kue donat klasik dengan lapisan gula yang dibakar di atasnya (creme brulee style), memberikan tekstur renyah dan rasa manis pahit",0,0,0
+25,Butterscotch,12,1,23000,Minuman perpaduan espresso dan susu dengan sentuhan manis lembut dari sirup butterscotch yang menghadirkan sensasi karamel hangat,0,1,1
+26,Butterscotch Latte,12,1,30000,Minuman ukuran besar dari perpaduan espresso dan susu dengan sentuhan manis lembut dari sirup butterscotch yang menghadirkan sensasi karamel hangat,1,1,1
+27,Candy Latte,12,1,23000,"Minuman latte dengan sentuhan manis seperti permen, memadukan espresso dan susu dengan rasa permen nostalgia masa kecil",0,1,1
+28,Candy Latte,12,1,30000,"Minuman ukuran besar dari latte dengan sentuhan manis seperti permen, memadukan espresso dan susu dengan rasa permen nostalgia masa kecil",1,1,1
+29,Cappuccino,5,1,22000,"Minuman dengan komposisi 1:1:1 antara espresso dari biji kopi Houseblend, susu steamed, dan busa susu (foam) yang tebal di atasnya",0,2,2
+30,Cappuccino,4,1,22000,"Minuman dengan komposisi 1:1:1 antara espresso dari biji kopi Arabica, susu steamed, dan busa susu (foam) yang tebal di atasnya",0,2,3
+31,Cappuccino,10,1,22000,"Minuman dengan komposisi 1:1:1 antara espresso dari biji kopi Housebland, susu dingin dengan es batu, dan busa susu (foam) yang tebal di atasnya",0,3,2
+32,Cappuccino,9,1,22000,"Minuman dengan komposisi 1:1:1 antara espresso dari biji kopi Arabica, susu dingin dengan es batu, dan busa susu (foam) yang tebal di atasnya",0,3,3
+33,Chamomile,12,4,20000,Minuman panas teh herbal dari bunga chamomile kering yang memberikan efek menenangkan dengan aroma lembut dan rasa ringan,0,1,0
+34,Chocolate,3,2,25000,Minuman cokelat klasik dengan campuran kakao berkualitas dan susu steamed yang creamy,0,2,0
+35,Chocolate,8,2,25000,"Minuman cokelat klasik dengan campuran kakao berkualitas, susu dingin dan es batu yang creamy",0,3,0
+36,Cold Brew,12,1,24000,"Kopi hasil seduhan dingin selama beberapa jam untuk rasa lebih halus, rendah asam, dan segar",0,1,1
+37,Chocolate,12,2,30000,"Minuman ukuran besar dari cokelat klasik dengan campuran kakao berkualitas, susu dingin dan es batu yang creamy",1,1,0
+38,Creamy Klepon,12,2,24000,"Minuman manis terinspirasi dari rasa klepon khas Indonesia, memadukan pandan, gula merah, dan susu lembut",0,1,0
+39,Donat Polos,12,3,10000,Kue donat klasik tanpa topping yang memberikan tekstur empuk dan ringan,0,0,0
+40,Espresso Arabica,13,1,12000,"Espresso dengan 100% biji Arabica yang dituangkan di atas es batu di dalam gelas, menghasilkan ekstraksi kopi dengan cita rasa lebih halus dan aromatik",0,3,3
+41,Espresso Arabica,1,1,12000,Espresso dengan 100% biji Arabica yang menghasilkan ekstraksi kopi dengan cita rasa lebih halus dan aromatik,0,1,3
+42,Espresso Houseblend,13,1,12000,"Espresso dengan pilihan biji Houseblend yang dituangkan di atas es batu di dalam gelas, menghasilkan ekstraksi kopi dengan cita rasa nutty dan aromatik",0,3,2
+43,Espresso Houseblend,1,1,12000,Espresso dengan pilihan biji Houseblend yang menghasilkan ekstraksi kopi dengan cita rasa nutty dan aromatik,0,1,2
+44,Extra Shot,7,0,6000,Tambahan 1 shot espresso dari pilihan biji Houseblend untuk cita rasa kopi yang lebih kuat di minuman,0,0,2
+45,Extra Shot,0,0,7000,Tambahan 1 shot espresso dari pilihan biji 100% Arabica untuk cita rasa kopi yang lebih kuat di minuman,0,0,3
+46,Forbidden Berry,12,2,24000,Minuman manis segar dengan perpaduan rahasia antara susu dingin dan berbagai buah beri yang menghasilkan sensasi manis-asam yang intens,0,1,0
+47,Friendly Coffee,6,1,23000,"Minuman kopi susu dengan perpaduan double shot espresso, susu steamed dan gula aren dengan cita rasa kopi yang lebih kuat",0,2,1
+48,Friendly Coffee,11,1,23000,"Minuman kopi susu dengan perpaduan double shot espresso, susu dingin, es batu dan gula aren dengan cita rasa kopi yang lebih kuat",0,3,1
+49,Friendly Coffee,3,1,23000,"Minuman kopi susu dengan perpaduan single shot espresso, susu steamed dan gula aren yang cocok untuk semua penikmat kopi",0,2,1
+50,Friendly Coffee,8,1,23000,"Minuman kopi susu dengan perpaduan single shot espresso, susu dingin, es batu dan gula aren yang cocok untuk semua penikmat kopi",0,3,1
+51,Friendly Coffee,12,1,30000,"Minuman ukuran besar dari kopi susu dengan perpaduan double shot espresso, susu dingin, es batu dan gula aren yang cocok untuk semua penikmat kopi",1,1,1
+52,Green Apple,12,4,21000,Minuman dingin bersoda yang menyegarkan dengan rasa apel hijau asam-manis yang berasal dari sirup green apple,0,1,0
+53,Green Thai Tea,12,4,21000,"Minuman teh hijau ala Thailand yang dipadukan dengan susu dingin, es batu, dan susu kental manis yang menghadirkan rasa lembut dan sedikit rempah",0,1,0
+54,Green Thai Tea,12,4,30000,"Minuman ukuran besar teh hijau ala Thailand yang dipadukan dengan susu dingin, es batu, dan susu kental manis yang menghadirkan rasa lembut dan sedikit rempah",1,1,0
+55,Donat Gula,12,3,12000,"Kue donat klasik dengan topping gula putih yang memberikan tekstur lembut, empuk dan ringan",0,0,0
+56,Happy Moca,3,1,30000,"Minuman campuran espresso, coklat bubuk, dan susu steamed yang memberi rasa creamy, manis dan sedikit rasa pahit",0,2,1
+57,Happy Moca,8,1,30000,"Minuman campuran espresso, coklat bubuk, susu dingin dan es batu yang memberi rasa creamy, manis dan sedikit rasa pahit",0,3,1
+58,Hazelnut Latte,12,1,23000,"Minuman latte dari perpaduan lembut susu dingin, espresso, dan sirup hazelnut yang memberikan aroma kacang hazelnut yang manis",0,1,1
+59,Hazelnut Latte,12,1,30000,"Minuman ukuran besar latte dari perpaduan lembut susu dingin, espresso, dan sirup hazelnut yang memberikan aroma kacang hazelnut yang manis",1,1,1
+60,Jasmine,8,4,21000,Minuman dingin teh herbal dari bunga jasmine kering yang memberikan aroma lembut dan rasa relaks,0,3,0
+61,Jasmine,3,4,21000,Minuman panas teh herbal dari bunga jasmine kering yang memberikan aroma lembut dan rasa relaks,0,2,0
+62,Jus Semangka,12,2,22000,Minuman jus segar dari potongan semangka asli tanpa tambahan pemanis buatan yang dibuat dengan proses cold pressed,0,1,0
+63,Lemon Tea,3,4,21000,Minuman panas teh hitam dengan perasan buah lemon yang menyegarkan dan sedikit asam,0,2,0
+64,Lemon Tea,8,4,21000,Minuman dingin teh hitam dengan perasan buah lemon yang menyegarkan dan sedikit asam,0,3,0
+65,Lemons,12,2,20000,Minuman dingin soda lemon segar dengan rasa masam ringan dan aroma citrus yang kuat,0,1,0
+66,Matcha Espresso,12,1,25000,"Minuman perpaduan antara matcha, espresso, susu dingin dan es batu yang memberi keseimbangan rasa teh hijau dan pahit yang unik",0,1,1
+67,Matcha Latte,8,2,24000,"Minuman latte perpaduan matcha Jepang dengan susu dingin, dan es batu yang menghasilkan rasa earthy dan creamy",0,3,0
+68,Matcha Latte,3,2,24000,Minuman latte perpaduan matcha Jepang dengan susu steamed yang menghasilkan rasa earthy dan creamy,0,2,0
+69,Matcha Latte,12,2,30000,"Minuman latte ukuran besar dari perpaduan matcha Jepang dengan susu dingin, dan es batu yang menghasilkan rasa earthy dan creamy",1,1,0
+70,Matcha Espresso,12,1,30000,"Minuman ukuran besar dari perpaduan antara matcha, espresso, susu dingin dan es batu yang memberi keseimbangan rasa teh hijau dan pahit yang unik",1,1,1
+71,Moody,12,4,23000,"Minuman dingin dari perpaduan teh hitam, jus citrus, dan es batu yang memberikan efek segar dan ceria",0,1,0
+72,Nostaltea,12,4,15000,Minuman dingin teh hitam yang dipadukan dengan gula aren yang membangkitkan kenangan masa lalu,0,1,0
+73,Not Tiramisu Latte,12,1,24000,"Minuman latte perpaduan espresso, susu dingin, es batu dan sirup tiramisu tanpa alkohol yang menghadirkan kesan kue dessert tiramisu",0,1,1
+74,Not Tiramisu Latte,12,1,30000,"Minuman latte ukuran besar dari perpaduan espresso, susu dingin, es batu dan sirup tiramisu tanpa alkohol yang menghadirkan kesan kue dessert tiramisu",1,1,1
+75,Nutella Meses,12,3,12000,Minuman cokelat dengan campuran Nutella dan taburan meses yang menciptakan rasa manis khas.,0,0,0
+76,Red Apple,12,4,21000,Minuman dingin bersoda yang menyegarkan dengan rasa apel merah asam-manis yang berasal dari sirup red apple,0,1,0
+77,Red Liquid,12,2,23000,"Minuman dingin perpaduan sirup strawbery dan delima, susu dingin, es batu dengan rasa asam segar",0,1,0
+78,Shakencano,12,1,21000,"Minuman dingin perpaduan espresso dan gula aren yang dikocok dengan es batu, menghasilkan kopi dingin berbuih dengan rasa pahit, manis dan segar",0,1,1
+79,Sitrus Cafe,12,1,24000,"Minuman dingin unik perpaduan antara espresso dan jus citrus, memberikan keseimbangan rasa segar asam dan pahit",0,1,1
+80,Soft Tea,12,4,18000,Minuman dingin teh manis ringan dengan aroma lembut yang menyegarkan,0,1,0
+81,Summer,12,4,23000,Minuman dingin bersoda dengan perpaduan sirup buah tropis segar yang menghadirkan rasa manis dan sedikit asam,0,1,0
+82,Sunset,12,2,23000,"Minuman dingin dari perpaduan teh hitam, sirup strawberry, jus citrus, dan es batu yang menyegarkan",0,1,0
+83,Susu Oat,12,0,10000,Tambahan susu alternatif berbahan dasar oat dengan rasa lembut dan sedikit gurih,0,0,0
+84,Thai Tea,12,4,21000,"Minuman teh hitam ala Thailand yang dipadukan dengan susu dingin, es batu, dan susu kental manis yang menghadirkan rasa lembut dan sedikit rempah",0,1,0
+85,Thai Tea,12,4,30000,"Minuman ukuran besar dari teh hitam ala Thailand yang dipadukan dengan susu dingin, es batu, dan susu kental manis yang menghadirkan rasa lembut dan sedikit rempah",1,1,0
+86,Upgrade Beans (Arabica),12,0,4000,"Tambahan pilihan untuk mengganti biji kopi Houseblend menjadi 100% Arabika yang lebih halus, sedikit asam dan aromatik",0,0,3
+87,Vanilla Latte,12,1,23000,"Minuman latte dari perpaduan lembut susu dingin, espresso, dan sirup vanilla yang memberikan aroma manis",0,1,1
+88,Vanilla Latte,12,1,30000,"Minuman ukuran besar latte dari perpaduan lembut susu dingin, espresso, dan sirup vanilla yang memberikan aroma manis",1,1,1
+89,White,12,1,30000,Minuman dingin kopi susu ringan dengan perpaduan espresso lembut dan susu dingin creamy khas signature kafe,1,1,1
+90,White,7,1,30000,Minuman dingin kopi susu ringan dengan perpaduan espresso dari biji kopi Housblend yang nutty dan susu dingin creamy khas signature kafe,1,1,2
+91,White,0,1,30000,Minuman dingin kopi susu ringan dengan perpaduan espresso dari biji kopi 100% Arabica yang aromatik dan susu dingin creamy khas signature kafe,1,1,3
+92,Croffle,12,3,28000,"Kue croissant dipanggang di waffle iron, renyah di luar, lembut di dalam",0,0,0
+93,Creamy Chocolate Cake,12,2,30000,Kue cokelat lembut bertekstur krim (mousse-style) dengan lapisan ganache yang manis dan lembut,0,1,0
+94,Waffle,12,3,25000,"Kue waffle panas, tekstur renyah di luar dan empuk di dalam, dapat diberi topping gula putih ataupun susu kental manis coklat",0,0,0
+95,Pisang Coklat,12,3,22000,Kue pisang yang dilapisi kulit renyah yang goreng dengan isi topping cokelat yang mirip dengan pisang karamel (1 porsi isi 2),0,0,0
